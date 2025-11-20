@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUET | Online Admission</title>
+  <link rel="stylesheet" href="applyadmission.css">
+</head>
+<body>
+  <header>
+    <h1>MUET Online Admission</h1>
+  </header>
+
+  <section class="admission-section">
+    <h2>Apply for Admission</h2>
+    <p>Click the button below to start your online admission process.</p>
+    <button id="applyBtn" class="apply-btn">Apply Now</button>
+
+    <!-- Hidden form -->
+    <form id="applyForm" class="hidden">
+      <h3>Admission Application Form</h3>
+
+      <label>Full Name:</label>
+      <input type="text" id="name" placeholder="Enter your full name" required>
+
+      <label>Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label>Program:</label>
+      <select id="program" required>
+        <option value="">Select Program</option>
+        <option value="Undergraduate">Undergraduate</option>
+        <option value="Postgraduate">Postgraduate</option>
+        <option value="PhD">PhD</option>
+      </select>
+
+      <button type="submit" class="submit-btn">Submit</button>
+      <p id="successMessage"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Mehran University of Engineering & Technology</p>
+  </footer>
+
+  <script src="applyadmission.js"></script>
+</body>
+</html>

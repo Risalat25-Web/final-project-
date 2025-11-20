@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUET | Register</title>
+  <link rel="stylesheet" href="registry.css">
+</head>
+<body>
+  <header>
+    <h1>MUET Registration</h1>
+  </header>
+
+  <section class="register-container">
+    <div class="register-box">
+      <h2>Create Your Account</h2>
+      <form id="registerForm">
+        <input type="text" id="fullname" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="password" id="password" placeholder="Create Password" required>
+        <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+        <select id="role" required>
+          <option value="">Select Role</option>
+          <option value="student">Student</option>
+          <option value="faculty">Faculty</option>
+        </select>
+        <button type="submit">Register</button>
+        <p class="login-link">Already have an account? <a href="login.html">Login Here</a></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Mehran University of Engineering & Technology | All Rights Reserved.</p>
+  </footer>
+
+  <script src="registry.js"></script>
+</body>
+</html>

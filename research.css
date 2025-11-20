@@ -1,0 +1,48 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f0f0f0;
+  text-align: center;
+  color: #002147;
+}
+
+header {
+  background: #002147;
+  color: white;
+  padding: 20px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a.active, nav a:hover {
+  color: #ffd700;
+}
+
+.research-section {
+  padding: 50px 20px;
+}
+
+.research-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.research-section li {
+  background-color: #ffd700;
+  color: #002147;
+  margin: 10px auto;
+  padding: 15px;
+  width: 70%;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+footer {
+  background: #001833;
+  color: white;
+  padding: 15px;
+}

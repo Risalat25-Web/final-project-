@@ -1,0 +1,55 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  text-align: center;
+  background: #f8f9fa;
+  color: #002147;
+}
+
+header {
+  background: #002147;
+  color: white;
+  padding: 20px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a.active, nav a:hover {
+  color: #ffd700;
+}
+
+.results-section {
+  padding: 50px 20px;
+}
+
+.results-section input {
+  padding: 12px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin: 10px 0;
+}
+
+.results-section button {
+  padding: 12px 25px;
+  background-color: #ffd700;
+  color: #002147;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.results-section button:hover {
+  background-color: white;
+}
+
+footer {
+  background: #001833;
+  color: white;
+  padding: 15px;
+}
